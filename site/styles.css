@@ -298,3 +298,22 @@ header a:focus-visible{outline-color:#e8c48a}
   text-align-last: auto;
   line-height: 1.6;
 }
+/* Quantum network background */
+body{background:#070b1a;color:#eef4ff}
+#network{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.wrap a:not(.btn),.hero .role,.muted{color:#7dd3fc}
+.hero img{border-color:#38bdf8}
+main section{border-bottom-color:rgb(255 255 255 / .12)}
+article,.skill-list li{color:#2b2418}
+article a{color:#7a4b16}
+/* Simple navigation bar with logo */
+header{background:linear-gradient(90deg,#1a2233,#1e2438 60%,#3b2a4d);padding:.7rem 2.25rem}
+header .brand{display:flex;align-items:center;gap:.8rem}
+.logo{display:grid;place-items:center;width:3rem;height:3rem;border-radius:12px;background:linear-gradient(135deg,#38bdf8,#ec4899);color:#fff;font-size:1.25rem;font-weight:800}
+.brand-text{display:flex;flex-direction:column;line-height:1.25}
+.brand-text strong{font-size:1.2rem}
+.brand-text small{font-size:.8rem;font-weight:400;color:#aab4c8}
+header nav{gap:2.5rem}
+header nav a{font-size:1rem;font-weight:400;color:#d5dbea}
+header nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
+@media(max-width:800px){header nav{gap:1rem}}
