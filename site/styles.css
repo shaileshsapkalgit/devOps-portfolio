@@ -317,3 +317,155 @@ header nav{gap:2.5rem}
 header nav a{font-size:1rem;font-weight:400;color:#d5dbea}
 header nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
 @media(max-width:800px){header nav{gap:1rem}}
+/* Free photo, no circle */
+.hero > img{border:0;border-radius:0;width:100%;height:auto}
+
+@media(min-width:801px){
+  main section.hero{grid-template-columns:420px minmax(0,1fr);padding-bottom:0}
+  .hero > img{align-self:end}
+}
+@media(max-width:800px){
+  .hero > img{width:240px;justify-self:center}
+}
+/* About section: design style */
+#about{font-family:Poppins,system-ui,sans-serif}
+#about h1{font-size:clamp(2rem,3.2vw,2.8rem);font-weight:700;color:#fff}
+#about h1 span{color:#38bdf8}
+#about p.role{font-size:2rem;font-weight:300;color:#7dd3fc;margin:.25rem 0 1.5rem}
+#about p:not(.role):not(.actions){color:#d5dbea;text-align:left;line-height:1.7}
+#about .actions .btn{background:rgb(56 189 248 / .12);border:1px solid #38bdf8;color:#fff}
+#about .actions .btn:hover,#about .actions .btn:focus-visible{background:#38bdf8;color:#07111f;box-shadow:0 0 18px rgb(56 189 248 / .5)}
+#about .actions .btn .ico{border-color:#38bdf8}
+/* Icon-only buttons */
+#about .actions{display:flex;gap:1rem;max-width:none}
+#about .actions .btn{width:3.25rem;height:3.25rem;padding:0;border-radius:50%;justify-content:center}
+#about .actions .btn .ico{width:2.3rem;height:2.3rem}
+#about .actions .btn .ico img{width:1.35rem;height:1.35rem}
+/* Fit About section on one screen */
+@media(min-width:801px){
+  main section#about{padding:1rem 0 0}
+  #about > img{width:auto;max-width:100%;max-height:calc(100svh - 6rem);justify-self:center}
+  #about h1{font-size:clamp(2rem,3vw,2.6rem)}
+  #about p.role{font-size:1.5rem;margin:.25rem 0 .75rem}
+  #about p:not(.role):not(.actions){font-size:1rem;line-height:1.6}
+}
+/* Fit Skills section on one screen */
+@media(min-width:901px){
+  main section#skills{padding:.5rem 0}
+  #skills h2{margin:0 0 .4rem;font-size:1.4rem}
+  #skills .flow{padding:.75rem .5rem;margin:0 0 1.75rem}
+  #skills .flow .logos{height:2.6rem;min-width:2.6rem;margin:0}
+  #skills .flow .logos img{width:1.15rem;height:1.15rem}
+  #skills .flow li:not(:last-child)::before,
+  #skills .flow li:not(:last-child)::after{top:calc(1.3rem - 2px)}
+  #skills .flow strong{margin-top:.35rem;font-size:.95rem}
+  #skills .flow span{font-size:.75rem;line-height:1.3}
+  #skills .cards{gap:.6rem;padding:.75rem}
+  #skills article{padding:.6rem .75rem}
+  #skills h3{font-size:.95rem;margin:0 0 .35rem}
+  #skills .tags{gap:.3rem;margin:0}
+  #skills .tags li{font-size:.78rem;line-height:1.5;padding:.1rem .5rem}
+  #skills .tags img{width:.95rem;height:.95rem}
+}
+/* White circles behind pipeline logos */
+#skills .flow .logos{background:#fff}
+  #experience h2{margin:0 0 .5rem;font-size:1.6rem}
+  #experience .xp{padding:1.25rem 1.75rem}
+  #experience .xp h3{font-size:1.25rem}
+  #experience .xp p{margin:.2rem 0 .6rem;font-size:.95rem}
+  #experience .xp ul{margin:0}
+  #experience .xp li{padding:.45rem 0;font-size:1rem;line-height:1.5}
+
+/* Keep navbar above everything */
+header{z-index:100}
+html{scroll-padding-top:6.6rem}
+/* Featured projects */
+#project .projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:.5rem}
+#project .projects article{display:flex;flex-direction:column;background:#111827;color:#e2e8f0;border:1px solid #334155;border-top:4px solid var(--c);border-radius:16px;padding:1.5rem;transition:transform .3s,box-shadow .3s,border-color .3s}
+#project .projects article:hover{transform:translateY(-8px);border-color:var(--c);box-shadow:0 0 28px color-mix(in srgb,var(--c) 35%,transparent)}
+#project .p-logos{display:flex;gap:.6rem;margin-bottom:1rem}
+#project .p-logos img{width:2.75rem;height:2.75rem;padding:.45rem;object-fit:contain;background:#fff;border-radius:12px}
+#project b{font-size:2.4rem;line-height:1.1;color:var(--c)}
+#project small{color:#94a3b8}
+#project h3{margin:1rem 0 .5rem;font-size:1.2rem;color:#fff}
+#project article p{margin:0 0 1rem;color:#cbd5e1}
+#project .tags{margin:auto 0 0}
+#project .tags li{color:#e2e8f0;border-color:#475569;font-size:.82rem}
+
+@media(max-width:900px){#project .projects{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){
+  #project .projects article{transition:none}
+  #project .projects article:hover{transform:none}
+}
+/* Smaller, neater project cards */
+#project .projects{width:100%;max-width:64rem;margin:.75rem auto 0;gap:1rem}
+#project .projects article{padding:1.1rem;border-radius:14px}
+#project .p-logos{gap:.45rem;margin-bottom:.75rem}
+#project .p-logos img{width:2.25rem;height:2.25rem;padding:.35rem;border-radius:10px}
+#project b{font-size:1.75rem}
+#project small{font-size:.8rem}
+#project h3{margin:.6rem 0 .35rem;font-size:1.05rem;line-height:1.35;min-height:2.7em}
+#project article p{margin:0 0 .75rem;font-size:.9rem;line-height:1.5}
+#project .tags{gap:.35rem}
+#project .tags li{font-size:.75rem;padding:.05rem .55rem}
+/* Certifications */
+.certs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:.5rem 0 2rem}
+#certifications .certs a{display:flex;flex-direction:column;align-items:center;gap:.75rem;padding:1.25rem 1rem;text-align:center;text-decoration:none;color:#e2e8f0;background:#111827;border:1px solid #334155;border-radius:16px;transition:transform .3s,border-color .3s,box-shadow .3s}
+#certifications .certs a:hover,#certifications .certs a:focus-visible{transform:translateY(-6px);border-color:#38bdf8;box-shadow:0 0 24px rgb(56 189 248 / .35)}
+.certs img{width:7rem;height:7rem;object-fit:contain;padding:.5rem;background:#fff;border-radius:50%}
+.certs strong{font-size:.95rem;line-height:1.4}
+.certs span{margin-top:auto;font-size:.85rem;color:#7dd3fc}
+
+@media(max-width:900px){.certs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.certs{grid-template-columns:1fr}}
+/* Five certificates in one row */
+.certs{grid-template-columns:repeat(5,minmax(0,1fr))}
+.certs img{width:6rem;height:6rem}
+@media(max-width:1000px){.certs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.certs{grid-template-columns:1fr}}
+/* Simple contact */
+#contact{text-align:left;align-items:flex-start}
+#contact h2{font-size:2.5rem;margin:0 0 1.25rem;padding-bottom:.5rem;border-bottom:4px solid #38bdf8}
+#contact p{margin:0 0 1rem;font-size:1.25rem}
+#contact h2 + p{max-width:36rem;margin-bottom:2rem;font-size:1.5rem;line-height:1.5;color:#cbd5e1}
+#contact a{margin-left:.6rem;color:#fff;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+#contact a:hover,#contact a:focus-visible{color:#38bdf8;text-decoration:underline;text-underline-offset:6px}
+/* Each menu link opens its section neatly below the navbar */
+@media(min-width:901px){
+  :root{--nav:4.5rem}
+  html{scroll-padding-top:var(--nav)}
+  header{height:var(--nav);flex-wrap:nowrap}
+
+  main section{min-height:calc(100svh - var(--nav))}
+  main section#skills,
+  main section#project,
+  main section#experience,
+  main section#certifications,
+  main section#contact{justify-content:flex-start;padding-top:1rem;padding-bottom:1rem}
+
+  main section#about{min-height:calc(100svh - var(--nav))}
+  #about > img{max-height:calc(100svh - var(--nav))}
+}
+/* Slimmer navbar */
+header{padding:.4rem 2rem}
+.logo{width:2.4rem;height:2.4rem;font-size:1rem;border-radius:10px}
+.brand-text strong{font-size:1.05rem}
+.brand-text small{font-size:.72rem}
+header nav a{font-size:.95rem}
+/* Contact panel */
+#contact{align-items:stretch;text-align:left}
+.hire{padding:3rem;border-radius:20px;border:1px solid #334155;border-left:6px solid #38bdf8;background:linear-gradient(120deg,#111827,#1e3a5f 70%,#32254d)}
+.hire .lead{max-width:40rem;margin:0 0 .5rem;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:700;line-height:1.25;color:#fff}
+.hire .sub{margin:0 0 2rem;font-size:1.15rem;color:#cbd5e1}
+.hire .ways{display:flex;flex-wrap:wrap;gap:1rem}
+#contact .hire a{padding:.8rem 1.4rem;border:1px solid #38bdf8;border-radius:99px;color:#fff;font-weight:600;text-decoration:none;overflow-wrap:anywhere;transition:background .25s,color .25s,transform .25s}
+#contact .hire a:hover,#contact .hire a:focus-visible{background:#38bdf8;color:#07111f;transform:translateY(-3px)}
+
+@media(max-width:600px){.hire{padding:1.5rem}}
+#contact h2{margin:0 0 1rem;font-size:2.2rem;color:#fff}
+
+/* Remove lines in Contact */
+#contact h2{border-bottom:0;padding-bottom:0}
+main section#contact{border-bottom:0}
+/* Website background colour */
+body{background:#0b1f2a}
