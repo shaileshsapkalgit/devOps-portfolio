@@ -469,3 +469,6 @@ header nav a{font-size:.95rem}
 main section#contact{border-bottom:0}
 /* Website background colour */
 body{background:#0b1f2a}
+.projects article:nth-child(1){--c:#38bdf8}
+.projects article:nth-child(2){--c:#a78bfa}
+.projects article:nth-child(3){--c:#fbbf24}
